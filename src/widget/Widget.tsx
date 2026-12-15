@@ -391,7 +391,7 @@ export function Widget() {
             </button>
             <a
               className="mola-btn ghost"
-              href="https://cal.com/shreyasrajsony11-ukmj10/dental-clinic-test-call"
+              href="#"
               target="_blank"
               rel="noreferrer"
             >

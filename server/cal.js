@@ -16,7 +16,7 @@ function headers(apiVersion = "2024-09-04") {
 }
 
 function eventTypeId() {
-  return Number(process.env.CAL_EVENT_TYPE_ID || "7123087");
+  return Number(process.env.CAL_EVENT_TYPE_ID);
 }
 
 export async function getSlots({ timezone, daysAhead = 7, preferredDate, excludeBooked = true } = {}) {

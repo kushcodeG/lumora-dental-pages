@@ -31,9 +31,9 @@ GEMINI_LIVE_MODEL=gemini-3.1-flash-live-preview
 GEMINI_LIVE_FALLBACK=gemini-2.5-flash-native-audio-latest
 GEMINI_VOICE=Aoede
 CAL_API_KEY=...               # Cal.com API v2 key
-CAL_EVENT_TYPE_ID=7123087
+CAL_EVENT_TYPE_ID=<your event type id>
 CAL_USERNAME=<cal username>
-CAL_EVENT_SLUG=dental-clinic-test-call
+CAL_EVENT_SLUG=<your event slug>
 CAL_TIMEZONE=Europe/London
 ADMIN_USER=admin
 ADMIN_PASSWORD=<strong password>
@@ -143,7 +143,7 @@ Cookie sessions: login (timing-safe-ish, constant bcrypt), `readSession`, `requi
 
 Login screen ("Front desk"). After login: 4 stat cards (Calls / Live / Booked / Not booked), then tabs:
 1. **Voice calls** — list (name, outcome badge, time) + detail pane: patient, email/phone, model, summary, walk-in slot, **recording player** (`<audio controls src="/api/calls/:id/recording">`, note "Left: caller · Right: Maya"), full colour-coded transcript (Maya=accent, Caller=ink). Polls every 4 s.
-2. **Shreyas CRM** — patients grouped by email/phone (name, contact, #calls, #booked, last-5 clickable call links that jump to the call tab).
+2. **Patient CRM** — patients grouped by email/phone (name, contact, #calls, #booked, last-5 clickable call links that jump to the call tab).
 3. **Cal.com bookings** — table with When / Who / Status / Meet link / **Cancel button** per booking.
 4. **Maya's prompt** — big monospace textarea, Save (PUT /api/prompt), Reset to default (DELETE), override indicator, live "~tokens" counter (chars/4). Edits affect the next call, no redeploy.
 Style: dark panel, line borders, small caps labels, booked=green, missed/cancelled=red, accent teal.

@@ -117,7 +117,7 @@ for color). **Never** swap the stack or "modernize" — just change text, links,
 1. **Brand name:** find `Mola Dental` (and standalone `Lumora`) across all `.html` → your business name.
 2. **Logo:** replace `assets/img/lumora-logo.svg` and `assets/img/lumora-logo-dark.svg` (footer) with
    your own SVG/PNG of the same dimensions. Replace `assets/img/favicon.svg` + `webclip.png` too.
-3. **Booking CTA:** find `https://cal.com/shreyasrajsony11-ukmj10/dental-clinic-test-call` (×6) → your Calendly/booking URL.
+3. **Booking CTA:** add your own scheduling URL to the appointment links when ready.
 4. **Phone / WhatsApp:** find `01143177002` (and `9193007512816` if present) → your number (the lead
    form opens a prefilled WhatsApp on submit — handled by the inline `lumoraLead` script before
    `</body>` on each index page).

@@ -84,7 +84,7 @@ export default function App() {
     [calls, activeId]
   );
 
-  // Shreyas CRM: group calls into patient records.
+  // Group calls into patient records.
   const patients = useMemo(() => {
     const byKey = new Map<
       string,

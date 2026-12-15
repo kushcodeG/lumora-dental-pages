@@ -15,7 +15,7 @@ npm start
 - Admin desk: http://127.0.0.1:8787/admin  
   credentials come from `.env` (`ADMIN_USER` / `ADMIN_PASSWORD`)
 
-The left speech bubble is Maya. Click it, allow the mic, and she books against Cal.com event **Dental Clinic Test Call** (`7123087`).
+The appointment and voice booking links have been disabled. Add your own booking service and backend before enabling them.
 
 ## Deploy
 
@@ -25,11 +25,11 @@ The left speech bubble is Maya. Click it, allow the mic, and she books against C
   npm i -g @railway/cli && railway login
   railway init        # create the project
   railway up          # deploys via the Dockerfile
-  railway variables --set "GEMINI_API_KEY=... CAL_API_KEY=... CAL_EVENT_TYPE_ID=7123087 CAL_USERNAME=... CAL_EVENT_SLUG=... CAL_TIMEZONE=Europe/London ADMIN_USER=admin ADMIN_PASSWORD=... SESSION_SECRET=... CLINIC_NAME=Westside Dentist CLINIC_PHONE=... CLINIC_EMAIL=..."
+  railway variables --set "GEMINI_API_KEY=... CAL_API_KEY=... CAL_EVENT_TYPE_ID=... CAL_USERNAME=... CAL_EVENT_SLUG=... CAL_TIMEZONE=Europe/London ADMIN_USER=admin ADMIN_PASSWORD=... SESSION_SECRET=... CLINIC_NAME=Westside Dentist CLINIC_PHONE=... CLINIC_EMAIL=..."
   railway domain      # prints the public URL, e.g. https://xxx.up.railway.app
   ```
   (Dashboard route works too: New Project → Deploy from GitHub repo → it auto-detects the Dockerfile; add the same variables; Settings → Networking → Generate Domain. The volume at `/app/data` keeps call transcripts across restarts.)
-  Then put that URL into `assets/js/backend-url.js` (`window.MOLA_BACKEND = "https://…up.railway.app"`), commit, and Pages rebuilds with the orb wired to it.
+  The booking links and voice widget are disabled in this clone. Add your own booking destination and backend before enabling them.
 
 ## What is wired
 

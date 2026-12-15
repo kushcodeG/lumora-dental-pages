@@ -44,7 +44,7 @@ deletes images during a re-skin, nothing ever shows a broken/gray/red box — it
 
 ## Wiring
 - Nav/footer links are local `.html` files. All "Book/Get Appointment" CTAs (×6) →
-  `https://cal.com/shreyasrajsony11-ukmj10/dental-clinic-test-call` (Shreyas's connected Calendly).
+  your own booking URL before re-enabling appointment links.
 
 ## Interactions
 - Webflow IX2 (jQuery-dependent) + GSAP/ScrollTrigger/SplitText + inline GSAP (animated counters
